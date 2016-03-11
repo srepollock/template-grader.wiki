@@ -1,6 +1,6 @@
 # Welcome to the template-grader wiki!
 
-This is just a reference guide to all the commands suitable for the script.
+A simple bunch of scripts to make some basic file templates.
 
 ### Table of Contents
 * [Why?](#why)
