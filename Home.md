@@ -36,5 +36,6 @@ Of course! It's on GitHub so it's almost expected that you send me some pull-req
     make_html.sh [Title] > [filename].html  
     make_java.sh [ClassName] [package] > [ClassName].java
     make_cs.sh [ClassName] [namespace] > [ClassName].cs
+    make_cs_unity.sh [ClassName] > [ClassName].cs
     make_ci_controller.sh [ControllerName] > [ControllerName].php
     maek_ci_model.sh [ModelName] > [ModelName].php
