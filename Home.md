@@ -18,13 +18,20 @@ With that all said, I want to keep my programming skills going, and thought it w
 
 How to configure your system to get this running.
 
-Clone the repo:
-    `git clone https://github.com/srepollock/template-grader ~/.templater`
+Clone the repo:  
+
+    git clone https://github.com/srepollock/template-grader ~/.templater
 to the 
+
     ~/.templater file.
-Then set add to your .bashrc or .zshrc (or any other bash you are using) 
-    `export PATH="$HOME/.templater/bin:$PATH"`
-This will create a reference path to the destination to call the commands from.
+Now set permissions to your `~/.templater/install.sh` with  
+
+    chmod a+x ~/.templater/install.sh  
+And finally run
+
+    ~/.templater/install.sh  
+
+That's it? Yes!
 
 # Can I add to the Project?
 
