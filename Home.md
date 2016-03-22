@@ -19,7 +19,7 @@ With that all said, I want to keep my programming skills going, and thought it w
 How to configure your system to get this running.
 
 Clone the repo:
-    `git clone https://github.com/srepollock/template-grader ~/.templater`) 
+    `git clone https://github.com/srepollock/template-grader ~/.templater`
 to the 
     ~/.templater file.
 Then set add to your .bashrc or .zshrc (or any other bash you are using) 
